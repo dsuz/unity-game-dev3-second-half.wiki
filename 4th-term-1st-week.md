@@ -36,9 +36,5 @@
 2D Animation については以下が参考になる。
 
 - [2D Animation パッケージスターティングガイド](https://blogs.unity3d.com/jp/2018/11/09/getting-started-with-unitys-2d-animation-package/)
-
 - [Unity2018標準のボーンアニメーションでいらすとやを動かす](https://qiita.com/naninunenoy/items/54d0f3e9a4949a7cc696) - 2D IK パッケージについての解説もある
-
 - [2d-animation-v2-samples (サンプルプロジェクト)](https://github.com/Unity-Technologies/2d-animation-v2-samples)
-
-  
