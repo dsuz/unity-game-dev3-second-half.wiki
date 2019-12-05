@@ -17,7 +17,7 @@
 
 アニメーションを作る（録画モード・レコードモード）やり方については以下が参考になる。
 
-- [Unity入門　~アニメーションを行うまで~](https://qiita.com/tanakaharuki/items/d6cf27ff620110d97f5e)
+- [Unity入門～アニメーションを行うまで～](https://qiita.com/tanakaharuki/items/d6cf27ff620110d97f5e)
 - [簡単に作成できる！Unityでアニメーションを作る方法【初心者向け】](https://techacademy.jp/magazine/9284)
 - [ゲームオブジェクトのアニメーション化](https://docs.unity3d.com/ja/2017.4/Manual/animeditor-AnimatingAGameObject.html)
 
