@@ -2,7 +2,10 @@
 
 - 2D スケルタル アニメーション
 
-## アセットをダウンロードする
+# アセットをダウンロードする
+
+適当なプロジェクトに [2DAnimationAsset.unitypackage](https://github.com/dsuz/unity-game-dev3-2019-2nd-term/raw/master/UnityPackages/2DAnimationAsset.unitypackage) をインポートする。
+
 
 # スケルタルアニメーションをする前に
 
@@ -14,7 +17,7 @@
 
 アニメーションを作る（録画モード・レコードモード）やり方については以下が参考になる。
 
-- [Unity入門～アニメーションを行うまで～](https://qiita.com/tanakaharuki/items/d6cf27ff620110d97f5e)
+- [Unity入門　~アニメーションを行うまで~](https://qiita.com/tanakaharuki/items/d6cf27ff620110d97f5e)
 - [簡単に作成できる！Unityでアニメーションを作る方法【初心者向け】](https://techacademy.jp/magazine/9284)
 - [ゲームオブジェクトのアニメーション化](https://docs.unity3d.com/ja/2017.4/Manual/animeditor-AnimatingAGameObject.html)
 
@@ -38,3 +41,5 @@
 - [2D Animation パッケージスターティングガイド](https://blogs.unity3d.com/jp/2018/11/09/getting-started-with-unitys-2d-animation-package/)
 - [Unity2018標準のボーンアニメーションでいらすとやを動かす](https://qiita.com/naninunenoy/items/54d0f3e9a4949a7cc696) - 2D IK パッケージについての解説もある
 - [2d-animation-v2-samples (サンプルプロジェクト)](https://github.com/Unity-Technologies/2d-animation-v2-samples)
+
+  
