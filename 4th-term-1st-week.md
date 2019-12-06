@@ -40,6 +40,8 @@
 
 - [2D Animation パッケージスターティングガイド](https://blogs.unity3d.com/jp/2018/11/09/getting-started-with-unitys-2d-animation-package/)
 - [Unity2018標準のボーンアニメーションでいらすとやを動かす](https://qiita.com/naninunenoy/items/54d0f3e9a4949a7cc696) - 2D IK パッケージについての解説もある
+- [【Unity】2D Animation（v2）でボーンベースで動くキャラクターを作る](http://tsubakit1.hateblo.jp/entry/2018/12/26/232238)
+- [「いらすとや」を本気でSpineアニメーションさせてみた](https://blog.nagisa-inc.jp/archives/2334)
 - [2d-animation-v2-samples (サンプルプロジェクト)](https://github.com/Unity-Technologies/2d-animation-v2-samples)
 
   
